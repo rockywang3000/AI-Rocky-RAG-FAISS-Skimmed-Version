@@ -1,4 +1,10 @@
+''' 
+Purpose: 
+The program will request customers through sending personalized emails to write reviews for their recently purchased products"
 
+Author: Rocky Wang
+Date: 8/2025
+'''
 from dotenv import load_dotenv
 from openai import AsyncOpenAI
 from agents import Agent, Runner, trace, function_tool,OpenAIChatCompletionsModel, input_guardrail, GuardrailFunctionOutput
@@ -275,6 +281,7 @@ async def chat(question, history):
 
 
 view = gr.ChatInterface(chat, type="messages").launch(inbrowser=True)
+
 
 
 
